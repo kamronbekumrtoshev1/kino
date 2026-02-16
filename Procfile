@@ -1,0 +1,1 @@
+worker: movie-bot.exe
